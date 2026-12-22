@@ -21,13 +21,9 @@ install passport.js
 
 # Cloning the Repository
 
-Initialize your local git repository 
+Clone this repository:
 
-    $ git init 
-
-Copy the project's HTTPS clone URL and type the following
-    
-    $ git clone https://access-token:glpat-s3onp4sT9jXnAAyN34cq@gitlab.cci.drexel.edu/fds22/72/72-g3/vision.git
+git clone https://github.com/yimusad/PlanIt-Team.git
 
 
 
